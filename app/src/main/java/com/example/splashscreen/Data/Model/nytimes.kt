@@ -1,0 +1,8 @@
+package com.example.splashscreen.Data.Model
+
+data class nytimes(
+    val copyright: String,
+    val num_results: Int,
+    val results: Results,
+    val status: String
+)
